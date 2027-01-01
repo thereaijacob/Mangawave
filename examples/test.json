@@ -1,0 +1,22 @@
+{
+    "title": "test",
+    "image": "./test.png",
+    "dialogue" : [
+        {
+            "id": 1,
+            "text": {
+            "eng": "Welcome to Manga Flow!",
+            "jpn": "「Manga Flow」へようこそ!",
+            "esp": "¡Bienvenido a Manga Flow!"
+        },
+        "position": {
+            "x": 100,
+            "y": 150
+        },
+        "font_size": 24,
+        "typing_speed": 50
+        }
+    ]
+}
+
+
